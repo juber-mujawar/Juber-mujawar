@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Skills in three connected constellations</title>
+  <desc id="desc">Product design: UX research, UI design, prototyping. Web development: HTML and CSS, JavaScript, accessibility. Visual identity: brand strategy, art direction, typography.</desc>
+  <rect width="1200" height="430" rx="8" fill="#0e1625"/>
+  <path d="M92 150H1108M92 320H1108" stroke="#70a9ff" stroke-opacity=".22"/>
+  <circle cx="94" cy="150" r="8" fill="#83b7ff"/>
+  <circle cx="94" cy="320" r="8" fill="#83b7ff"/>
+  <circle cx="1106" cy="150" r="8" fill="#83b7ff"/>
+  <circle cx="1106" cy="320" r="8" fill="#83b7ff"/>
+  <text x="72" y="68" fill="#83b7ff" font-family="Arial,sans-serif" font-size="52" font-weight="700" letter-spacing="4">01 / PRODUCT DESIGN</text>
+  <text x="72" y="126" fill="#f1f5fb" font-family="Arial,sans-serif" font-size="52">UX research  ·  UI design  ·  Prototyping</text>
+  <text x="72" y="228" fill="#83b7ff" font-family="Arial,sans-serif" font-size="52" font-weight="700" letter-spacing="4">02 / WEB DEVELOPMENT</text>
+  <text x="72" y="286" fill="#f1f5fb" font-family="Arial,sans-serif" font-size="52">HTML &amp; CSS  ·  JavaScript  ·  Accessibility</text>
+  <text x="72" y="390" fill="#83b7ff" font-family="Arial,sans-serif" font-size="52" font-weight="700" letter-spacing="4">03 / VISUAL IDENTITY</text>
+  <text x="72" y="448" fill="#f1f5fb" font-family="Arial,sans-serif" font-size="52">Brand strategy  ·  Art direction</text>
+  <text x="72" y="500" fill="#f1f5fb" font-family="Arial,sans-serif" font-size="52">Typography</text>
+</svg>

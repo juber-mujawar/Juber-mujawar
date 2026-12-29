@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Case study two — project details needed</title>
+  <desc id="desc">A geometric case-study placeholder. The portfolio contains no verified project title, result, technology, or destination.</desc>
+  <rect width="1200" height="300" rx="8" fill="#edf2f8"/>
+  <path d="M0 255H1200M720 0V300" stroke="#163453" stroke-opacity=".1"/>
+  <path d="M940 48 1035 145 940 242 845 145Z" fill="#e3ebf5" stroke="#205eaa" stroke-opacity=".7" stroke-width="2"/>
+  <path d="M940 77 1006 145 940 213 874 145Z" fill="none" stroke="#286bb7" stroke-opacity=".45"/>
+  <circle cx="940" cy="48" r="7" fill="#286bb7"/>
+  <text x="56" y="72" fill="#205eaa" font-family="Arial,sans-serif" font-size="52" font-weight="700" letter-spacing="4">CASE STUDY 02</text>
+  <text x="56" y="153" fill="#10192a" font-family="Arial,sans-serif" font-size="62" font-weight="700">Project details needed</text>
+  <text x="56" y="218" fill="#485d75" font-family="Arial,sans-serif" font-size="52">Title + outcome needed</text>
+  <text x="56" y="274" fill="#485d75" font-family="Arial,sans-serif" font-size="52">Tech + verified URL needed</text>
+</svg>

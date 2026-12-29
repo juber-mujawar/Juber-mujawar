@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="56" viewBox="0 0 1200 56" role="img" aria-label="Thin blue orbital section divider">
+  <path d="M0 28H570M630 28H1200" stroke="#286bb7" stroke-opacity=".32"/>
+  <circle cx="600" cy="28" r="15" fill="none" stroke="#286bb7" stroke-opacity=".7"/>
+  <circle cx="600" cy="28" r="5" fill="#286bb7"/>
+</svg>

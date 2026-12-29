@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="145" viewBox="0 0 1200 145" role="img" aria-labelledby="title desc">
+  <title id="title">Make something meaningful with Juber Mujawar</title>
+  <desc id="desc">A quiet orbital close. Contact Juber at jubermujawar@gmail.com.</desc>
+  <path d="M30 36H1170" stroke="#286bb7" stroke-opacity=".3"/>
+  <circle cx="81" cy="90" r="30" fill="none" stroke="#286bb7" stroke-opacity=".65"/>
+  <circle cx="81" cy="90" r="7" fill="#286bb7"/>
+  <text x="140" y="84" fill="#10192a" font-family="Arial,sans-serif" font-size="55" font-weight="700">Make something meaningful.</text>
+  <text x="142" y="124" fill="#485d75" font-family="Arial,sans-serif" font-size="52">Juber Mujawar  ·  Designer &amp; developer</text>
+  <path d="M1060 82h60m-18-18 18 18-18 18" fill="none" stroke="#205eaa" stroke-width="3"/>
+</svg>

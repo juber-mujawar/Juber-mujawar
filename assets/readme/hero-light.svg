@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <title id="title">Juber Mujawar — independent designer and developer</title>
+  <desc id="desc">A blue-hour orbital illustration for a designer and developer who turns complex ideas into clear, useful, memorable experiences.</desc>
+  <style>
+    .orbit { transform-box: fill-box; transform-origin: center; animation: revolve 48s linear infinite; }
+    @keyframes revolve { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { .orbit { animation: none; } }
+  </style>
+  <rect width="1200" height="400" fill="#f4f7fb"/>
+  <path d="M0 350H1200M0 375H1200M820 0V400M860 0V400" stroke="#163453" stroke-opacity=".09"/>
+  <circle cx="1020" cy="200" r="178" fill="none" stroke="#286bb7" stroke-opacity=".14"/>
+  <circle cx="1020" cy="200" r="132" fill="none" stroke="#286bb7" stroke-opacity=".24" stroke-dasharray="2 10"/>
+  <ellipse class="orbit" cx="1020" cy="200" rx="82" ry="174" fill="none" stroke="#286bb7" stroke-opacity=".55" transform="rotate(44 1020 200)"/>
+  <circle cx="1089" cy="60" r="7" fill="#286bb7"/>
+  <circle cx="1020" cy="200" r="46" fill="#e6edf7" stroke="#286bb7" stroke-opacity=".5"/>
+  <path d="M998 200h44M1020 178v44" stroke="#205eaa" stroke-width="2" stroke-opacity=".8"/>
+  <text x="76" y="87" fill="#205eaa" font-family="Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="5">INDEPENDENT DESIGN + DEVELOPMENT</text>
+  <text x="76" y="190" fill="#10192a" font-family="Arial,sans-serif" font-size="92" font-weight="700" letter-spacing="-5">Juber Mujawar</text>
+  <text x="80" y="252" fill="#485d75" font-family="Arial,sans-serif" font-size="54">Designer &amp; developer</text>
+  <text x="80" y="315" fill="#10192a" font-family="Arial,sans-serif" font-size="56">Clear ideas. Useful, memorable</text>
+  <text x="80" y="375" fill="#10192a" font-family="Arial,sans-serif" font-size="56">experiences.</text>
+  <path d="M80 393h390" stroke="#286bb7" stroke-width="3"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Case study three — project details needed</title>
+  <desc id="desc">A connected-node case-study placeholder. The portfolio contains no verified project title, result, technology, or destination.</desc>
+  <rect width="1200" height="300" rx="8" fill="#edf2f8"/>
+  <path d="M0 255H1200M720 0V300" stroke="#163453" stroke-opacity=".1"/>
+  <path d="M866 98 940 145 1014 98M866 192 940 145 1014 192M866 98V192M1014 98V192" fill="none" stroke="#286bb7" stroke-opacity=".55" stroke-width="2"/>
+  <circle cx="866" cy="98" r="14" fill="#e3ebf5" stroke="#205eaa" stroke-width="2"/>
+  <circle cx="1014" cy="98" r="14" fill="#e3ebf5" stroke="#205eaa" stroke-width="2"/>
+  <circle cx="940" cy="145" r="20" fill="#286bb7"/>
+  <circle cx="866" cy="192" r="14" fill="#e3ebf5" stroke="#205eaa" stroke-width="2"/>
+  <circle cx="1014" cy="192" r="14" fill="#e3ebf5" stroke="#205eaa" stroke-width="2"/>
+  <text x="56" y="72" fill="#205eaa" font-family="Arial,sans-serif" font-size="52" font-weight="700" letter-spacing="4">CASE STUDY 03</text>
+  <text x="56" y="153" fill="#10192a" font-family="Arial,sans-serif" font-size="62" font-weight="700">Project details needed</text>
+  <text x="56" y="218" fill="#485d75" font-family="Arial,sans-serif" font-size="52">Title + outcome needed</text>
+  <text x="56" y="274" fill="#485d75" font-family="Arial,sans-serif" font-size="52">Tech + verified URL needed</text>
+</svg>
